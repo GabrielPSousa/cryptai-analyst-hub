@@ -92,7 +92,7 @@ Abra o navegador em `http://localhost:3001` e comece a gerar suas análises!
 
 ---
 
-## 💡 Destaques do Projeto (Para Recrutadores)
+## 💡 Destaques do Projeto
 
 - **Clean Architecture & DDD:** O Backend não depende do banco de dados para definir a modelagem.
 - **Micro-orquestração Assíncrona:** Desacoplamento perfeito entre quem "pede a análise" e quem "pensa sobre a análise" via SQS, o que previne timeouts de HTTP em inferências demoradas de IA.
